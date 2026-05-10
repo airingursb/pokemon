@@ -1,0 +1,51 @@
+:root {
+  /* paper / structure */
+  --paper:        #f5f1e8;
+  --card:         #faf6ec;
+  --rule:         #e4dcc4;
+
+  /* sage greens */
+  --sage:         #7a8c5c;
+  --sage-soft:    #c8d6a8;
+  --sage-tint:    #e8efd6;
+
+  /* sticky note */
+  --note:         #fff8e1;
+  --note-edge:    #d4b56a;
+
+  /* accents */
+  --accent:       #d6738c;
+
+  /* ink */
+  --ink:          #3a3a2e;
+  --ink-muted:    #7a6c5c;
+
+  /* type colors (官方色降饱和 8%) */
+  --type-normal:   #b8b09a;
+  --type-fire:     #ee9868;
+  --type-water:    #7c9fd8;
+  --type-electric: #f4d88a;
+  --type-grass:    #a5c47a;
+  --type-ice:      #aedede;
+  --type-fighting: #c75545;
+  --type-poison:   #b07ab0;
+  --type-ground:   #d8be73;
+  --type-flying:   #aa9ae8;
+  --type-psychic:  #f0739c;
+  --type-bug:      #b3c14b;
+  --type-rock:     #c5b576;
+  --type-ghost:    #836bab;
+  --type-dragon:   #8067e8;
+  --type-dark:     #786a5d;
+  --type-steel:    #c5c5d2;
+  --type-fairy:    #efbcc7;
+
+  /* shadows */
+  --shadow-card:   0 1px 2px rgba(58, 58, 46, 0.04);
+  --shadow-soft:   0 4px 16px rgba(58, 58, 46, 0.06);
+
+  /* radii */
+  --r-sm: 4px;
+  --r:    8px;
+  --r-lg: 12px;
+}

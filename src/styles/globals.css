@@ -1,0 +1,94 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, monospace;
+
+  --color-paper: #f5f1e8;
+  --color-card: #faf6ec;
+  --color-rule: #e4dcc4;
+  --color-sage: #7a8c5c;
+  --color-sage-soft: #c8d6a8;
+  --color-sage-tint: #e8efd6;
+  --color-ink: #3a3a2e;
+  --color-ink-muted: #7a6c5c;
+  --color-accent: #d6738c;
+  --color-note: #fff8e1;
+  --color-note-edge: #d4b56a;
+}
+
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 14px;
+  line-height: 1.55;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  background-image: url("/textures/paper.png");
+  background-size: 320px 320px;
+  mix-blend-mode: multiply;
+  opacity: 0.5;
+  pointer-events: none;
+  z-index: 0;
+}
+
+#root {
+  position: relative;
+  z-index: 1;
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0;
+}
+
+.label {
+  font-size: 10px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  color: var(--sage);
+  text-transform: uppercase;
+}
+
+.note {
+  background: var(--note);
+  border-left: 3px solid var(--note-edge);
+  padding: 8px 12px;
+  font-style: italic;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.card {
+  background: var(--card);
+  border: 1px solid var(--rule);
+  border-radius: var(--r);
+  box-shadow: var(--shadow-card);
+}
+
+.chip {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 10px;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  font-weight: 600;
+  color: var(--ink);
+}

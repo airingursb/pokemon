@@ -1,0 +1,210 @@
+[
+  {
+    "id": 1,
+    "name": "Bulbasaur",
+    "species": "Seed Pokémon",
+    "number": "N° 001",
+    "types": [
+      "grass",
+      "poison"
+    ],
+    "height": 0.7,
+    "weight": 6.9,
+    "habitat": "grassland",
+    "rarity": "uncommon",
+    "stats": {
+      "hp": 45,
+      "atk": 49,
+      "def": 49,
+      "spa": 65,
+      "spd": 65,
+      "spe": 45
+    },
+    "dexEntry": "A strange seed was planted on its back at birth. The plant sprouts and grows with this POKéMON.",
+    "funFact": "Can survive days without eating thanks to photosynthesis on its back.",
+    "evolution": [
+      {
+        "id": 1,
+        "name": "Bulbasaur"
+      },
+      {
+        "id": 2,
+        "name": "Ivysaur",
+        "trigger": "Lv 16"
+      },
+      {
+        "id": 3,
+        "name": "Venusaur",
+        "trigger": "Lv 32"
+      }
+    ],
+    "signatureMoves": [
+      {
+        "name": "vine whip",
+        "type": "grass",
+        "power": 45,
+        "pp": 25
+      },
+      {
+        "name": "razor leaf",
+        "type": "grass",
+        "power": 55,
+        "pp": 25
+      },
+      {
+        "name": "sleep powder",
+        "type": "grass",
+        "power": null,
+        "pp": 15
+      },
+      {
+        "name": "solar beam",
+        "type": "grass",
+        "power": 120,
+        "pp": 10
+      }
+    ],
+    "cryUrl": "/cries/001.mp3",
+    "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+    "shinySpriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1.png",
+    "modelUrl": "/models/bulbasaur.glb"
+  },
+  {
+    "id": 4,
+    "name": "Charmander",
+    "species": "Lizard Pokémon",
+    "number": "N° 004",
+    "types": [
+      "fire"
+    ],
+    "height": 0.6,
+    "weight": 8.5,
+    "habitat": "mountain",
+    "rarity": "uncommon",
+    "stats": {
+      "hp": 39,
+      "atk": 52,
+      "def": 43,
+      "spa": 60,
+      "spd": 50,
+      "spe": 65
+    },
+    "dexEntry": "Obviously prefers hot places. When it rains, steam is said to spout from the tip of its tail.",
+    "funFact": "The flame on its tail dims when it's unwell — and goes out only when it dies.",
+    "evolution": [
+      {
+        "id": 4,
+        "name": "Charmander"
+      },
+      {
+        "id": 5,
+        "name": "Charmeleon",
+        "trigger": "Lv 16"
+      },
+      {
+        "id": 6,
+        "name": "Charizard",
+        "trigger": "Lv 36"
+      }
+    ],
+    "signatureMoves": [
+      {
+        "name": "ember",
+        "type": "fire",
+        "power": 40,
+        "pp": 25
+      },
+      {
+        "name": "dragon rage",
+        "type": "dragon",
+        "power": null,
+        "pp": 10
+      },
+      {
+        "name": "flamethrower",
+        "type": "fire",
+        "power": 90,
+        "pp": 15
+      },
+      {
+        "name": "slash",
+        "type": "normal",
+        "power": 70,
+        "pp": 20
+      }
+    ],
+    "cryUrl": "/cries/004.mp3",
+    "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+    "shinySpriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/4.png",
+    "modelUrl": "/models/charmander.glb"
+  },
+  {
+    "id": 7,
+    "name": "Squirtle",
+    "species": "Tiny Turtle Pokémon",
+    "number": "N° 007",
+    "types": [
+      "water"
+    ],
+    "height": 0.5,
+    "weight": 9,
+    "habitat": "waters-edge",
+    "rarity": "uncommon",
+    "stats": {
+      "hp": 44,
+      "atk": 48,
+      "def": 65,
+      "spa": 50,
+      "spd": 64,
+      "spe": 43
+    },
+    "dexEntry": "After birth, its back swells and hardens into a shell. Powerfully sprays foam from its mouth.",
+    "funFact": "When it retracts into its shell, it can spray foamy water from holes in the back.",
+    "evolution": [
+      {
+        "id": 7,
+        "name": "Squirtle"
+      },
+      {
+        "id": 8,
+        "name": "Wartortle",
+        "trigger": "Lv 16"
+      },
+      {
+        "id": 9,
+        "name": "Blastoise",
+        "trigger": "Lv 36"
+      }
+    ],
+    "signatureMoves": [
+      {
+        "name": "water gun",
+        "type": "water",
+        "power": 40,
+        "pp": 25
+      },
+      {
+        "name": "bubble",
+        "type": "water",
+        "power": 40,
+        "pp": 30
+      },
+      {
+        "name": "withdraw",
+        "type": "water",
+        "power": null,
+        "pp": 40
+      },
+      {
+        "name": "hydro pump",
+        "type": "water",
+        "power": 110,
+        "pp": 5
+      }
+    ],
+    "cryUrl": "/cries/007.mp3",
+    "spriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+    "shinySpriteUrl": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/7.png",
+    "modelUrl": "/models/squirtle.glb"
+  }
+]
