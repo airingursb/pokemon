@@ -151,7 +151,7 @@ async function fetchOne(id: number): Promise<Pokemon> {
     cryUrl: `/cries/${padded}.mp3`,
     spriteUrl: p.sprites.front_default,
     shinySpriteUrl: p.sprites.front_shiny,
-    modelUrl: `/models/${p.name}.glb`,
+    modelUrl: `/models/${p.name.toLowerCase()}.glb`,
   };
 }
 

@@ -19,9 +19,9 @@ Open the URL Vite prints (e.g., `http://localhost:5173`).
 
 Featured: Bulbasaur · Charmander · Squirtle.
 
-3D models in `public/models/` are currently **procedural placeholders** built
-from Three.js primitives. Swap in real CC-licensed GLB models from Sketchfab
-(see "Asset attributions" below) to upgrade the hero stage.
+3D models loaded from real GLB assets in `public/models/`. If a GLB ever
+fails to load, the viewer falls through Suspense to procedural Three.js
+primitives in `src/components/stage/ProceduralPokemon.tsx`.
 
 ## Asset attributions
 
@@ -30,9 +30,11 @@ from Three.js primitives. Swap in real CC-licensed GLB models from Sketchfab
   community Pokémon projects.
 - **Sprites** — official front sprites served from PokeAPI's GitHub
   (`raw.githubusercontent.com/PokeAPI/sprites`).
-- **3D models** — placeholder primitives (no third-party assets bundled).
-  Replace with CC-BY / CC0 GLB files from Sketchfab or another licensed
-  source, dropping them in `public/models/{bulbasaur,charmander,squirtle}.glb`.
+- **3D models** — community-curated GLBs from
+  `Pokemon-3D-api/assets` (Draco-compressed; vendored into
+  `public/models/`). Original models authored by Sketchfab community
+  artists; the upstream project documents fan-art / fair-use posture for
+  non-commercial use.
 
 Pokémon names, species, sprites, and biological data © Nintendo / Game Freak /
 The Pokémon Company. This is a non-commercial fan study; all marks belong to
